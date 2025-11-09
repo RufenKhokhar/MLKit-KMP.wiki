@@ -2,5 +2,6 @@
 * [Setup](Setup)
 * [Image Input Helpers](Image-Input-Helpers)
 * [Barcode Scanning](Barcode-Scanning)
+* [Face Detection](Face-Detection)
 * [Examples](Examples)
 * [Roadmap](Roadmap)

@@ -12,6 +12,7 @@ Kotlin Multiplatform bindings for Google ML Kit. This library wraps ML Kit’s n
 ## Documentation
 - **[Setup](./Setup)** — dependencies, CocoaPods, tips
 - **[Barcode Scanning](./Barcode-Scanning)** — API usage and best practices
+- **[Face Detection](./Face-Detection)** — API usage and best practices
 - **[Image Input Helpers](./Image-Input-Helpers)** — platform helpers and notes
 - **[Examples](./Examples)** — shared and platform code samples
 - **[Roadmap](./Roadmap)** — ML Kit feature coverage

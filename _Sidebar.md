@@ -4,4 +4,3 @@
 * [Barcode Scanning](Barcode-Scanning)
 * [Examples](Examples)
 * [Roadmap](Roadmap)
-* [Contributing](../blob/main/CONTRIBUTING.md)

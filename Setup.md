@@ -12,7 +12,14 @@ kotlin {
     sourceSets {
         val commonMain by getting {
             dependencies {
+                //for barcode scanning bundled model
                 implementation("io.github.rufenkhokhar:mlkit-barcode:+")
+                // if you want to use the Play Services model
+                implementation("io.github.rufenkhokhar:mlkit-barcode-play-services:+")
+                //for face detection bundled model
+                implementation("io.github.rufenkhokhar:mlkit-face-detection:+")
+                // if you want to use the Play Services model
+                implementation("io.github.rufenkhokhar:mlkit-face-detection-play-services:+")
             }
         }
     }

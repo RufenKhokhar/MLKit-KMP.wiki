@@ -7,7 +7,6 @@ val detector = FaceDetection.getInstance()
 ```
 
 ### Tips
-- **Formats:** Restricting formats reduces work per frame and speeds up detection.
 - **Lifecycle:** Reuse a single `FaceDetection` instance rather than creating one per frame.
 
 ## Process frames (common code)
